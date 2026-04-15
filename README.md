@@ -1,6 +1,6 @@
-# Chat App
+# InsightChat: Agentic Data Analysis & Execution Engine
 
-A React chatbot with Gemini AI, web search, user auth, MongoDB persistence, and client-side data analysis. Glassmorphism UI with streaming responses, CSV upload, and code execution.
+InsightChat is a React-powered intelligent agent designed for seamless data analysis and exploration. Built with a stunning Glassmorphism UI, it integrates Google Gemini, web search grounding, and secure MongoDB persistence. It provides a full-stack environment where users can drag-and-drop CSVs, and the agent automatically synthesizes insights, executes Python code for advanced modeling, and generates visualizations in real-time.
 
 ## How It Works
 
